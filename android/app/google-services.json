@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962524800527",
+    "project_id": "metosense-69bc8",
+    "storage_bucket": "metosense-69bc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962524800527:android:2de9477769b08b9b39657a",
+        "android_client_info": {
+          "package_name": "com.example.metosense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGW1NJNWgYTGrQH_M7N0Fv7dHOuo9tra8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
